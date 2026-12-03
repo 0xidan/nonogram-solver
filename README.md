@@ -1,5 +1,9 @@
 # Nonogram Solver — Propagation, Probing, and Search
 
+![make.fun bounty](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)
+![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/0xidan/nonogram-solver/rank.svg)
+![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/0xidan/nonogram-solver/reward.svg)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-nonogram--solver-gold)](https://make.fun/bounty/nonogram-solver-01-run-20261202)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Node 22](https://img.shields.io/badge/node-22.x-brightgreen)](https://nodejs.org)
